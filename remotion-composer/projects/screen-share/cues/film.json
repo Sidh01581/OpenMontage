@@ -1,0 +1,271 @@
+{
+ "duration_s": 51.4,
+ "tempo": 1.0,
+ "beats": {
+  "joins": [
+   0,
+   0.6,
+   1.2,
+   1.8,
+   2.4
+  ],
+  "share_on": 14.43,
+  "clicks": 21.05,
+  "freeze": 24.49,
+  "laugh_on": 34.87,
+  "straight_face": 39.22,
+  "vero_freeze": 44.44,
+  "vero_left": 45.46,
+  "dev_off": 47.37,
+  "theo_off": 48.7,
+  "unfreeze": 49.4
+ },
+ "vo": [
+  {
+   "id": "P1",
+   "at": 2.8
+  },
+  {
+   "id": "D1",
+   "at": 5.36
+  },
+  {
+   "id": "T1",
+   "at": 6.25
+  },
+  {
+   "id": "V1",
+   "at": 7.22
+  },
+  {
+   "id": "P2",
+   "at": 8.28
+  },
+  {
+   "id": "A1",
+   "at": 12.27
+  },
+  {
+   "id": "P3a",
+   "at": 16.03
+  },
+  {
+   "id": "P3b",
+   "at": 16.97
+  },
+  {
+   "id": "A2",
+   "at": 19.1
+  },
+  {
+   "id": "A3a",
+   "at": 21.85
+  },
+  {
+   "id": "A3b",
+   "at": 22.71
+  },
+  {
+   "id": "A4",
+   "at": 25.89
+  },
+  {
+   "id": "P4a",
+   "at": 29.36
+  },
+  {
+   "id": "P4b",
+   "at": 30.32
+  },
+  {
+   "id": "A5",
+   "at": 32.99
+  },
+  {
+   "id": "D2",
+   "at": 35.42
+  },
+  {
+   "id": "T2",
+   "at": 37.83
+  },
+  {
+   "id": "A6",
+   "at": 40.12
+  },
+  {
+   "id": "V2a",
+   "at": 42.37
+  },
+  {
+   "id": "V2b",
+   "at": 43.06
+  },
+  {
+   "id": "P5a",
+   "at": 46.46
+  },
+  {
+   "id": "P5b",
+   "at": 47.77
+  }
+ ],
+ "sfx": [
+  {
+   "name": "join_chime",
+   "at": 0,
+   "gain": 0.45
+  },
+  {
+   "name": "join_chime",
+   "at": 0.6,
+   "gain": 0.45
+  },
+  {
+   "name": "join_chime",
+   "at": 1.2,
+   "gain": 0.45
+  },
+  {
+   "name": "join_chime",
+   "at": 1.8,
+   "gain": 0.45
+  },
+  {
+   "name": "join_chime",
+   "at": 2.4,
+   "gain": 0.45
+  },
+  {
+   "name": "unmute_click",
+   "at": 5.11,
+   "gain": 0.5
+  },
+  {
+   "name": "unmute_click",
+   "at": 6.0,
+   "gain": 0.5
+  },
+  {
+   "name": "unmute_click",
+   "at": 6.97,
+   "gain": 0.5
+  },
+  {
+   "name": "share_start",
+   "at": 14.43,
+   "gain": 0.5
+  },
+  {
+   "name": "mouse_clicks",
+   "at": 21.05,
+   "gain": 0.7,
+   "dur": 2.4,
+   "fade": 0.2
+  },
+  {
+   "name": "mouse_clicks",
+   "at": 21.18,
+   "gain": 0.5,
+   "dur": 2.2,
+   "fade": 0.2
+  },
+  {
+   "name": "game_loop",
+   "at": 14.48,
+   "gain": 0.4,
+   "dur": 10.009999999999998,
+   "fade": 0.01
+  },
+  {
+   "name": "tire_screech",
+   "at": 15.33,
+   "gain": 0.3
+  },
+  {
+   "name": "freeze_stutter",
+   "at": 24.49,
+   "gain": 0.38,
+   "dur": 1.0,
+   "fade": 0.05
+  },
+  {
+   "name": "error_chime",
+   "at": 25.54,
+   "gain": 0.4
+  },
+  {
+   "name": "unmute_click",
+   "at": 34.87,
+   "gain": 0.45
+  },
+  {
+   "name": "unmute_click",
+   "at": 35.02,
+   "gain": 0.45
+  },
+  {
+   "name": "giggle_dev",
+   "at": 35.02,
+   "gain": 0.3
+  },
+  {
+   "name": "giggle_theo",
+   "at": 35.32,
+   "gain": 0.26
+  },
+  {
+   "name": "giggle_dev",
+   "at": 39.27,
+   "gain": 0.24,
+   "dur": 1.2,
+   "fade": 0.4
+  },
+  {
+   "name": "giggle_theo",
+   "at": 39.42,
+   "gain": 0.2,
+   "dur": 1.0,
+   "fade": 0.4
+  },
+  {
+   "name": "freeze_stutter",
+   "at": 44.44,
+   "gain": 0.12,
+   "dur": 0.35,
+   "fade": 0.05
+  },
+  {
+   "name": "leave_blip",
+   "at": 45.46,
+   "gain": 0.5
+  },
+  {
+   "name": "unmute_click",
+   "at": 47.37,
+   "gain": 0.6
+  },
+  {
+   "name": "unmute_click",
+   "at": 48.7,
+   "gain": 0.6
+  },
+  {
+   "name": "game_loop",
+   "at": 49.4,
+   "gain": 0.5,
+   "dur": 2.0,
+   "fade": 0.3
+  },
+  {
+   "name": "tire_screech",
+   "at": 49.45,
+   "gain": 0.4
+  },
+  {
+   "name": "horn",
+   "at": 49.9,
+   "gain": 0.45
+  }
+ ]
+}

@@ -246,14 +246,34 @@ export const VideoCallScreen: React.FC<{
   participants: Participant[]; layout?: "grid" | "speaker"; aspect?: "16:9" | "9:16";
   activeSpeaker?: number; title?: string; clock?: string; selfMuted?: boolean;
   align?: "center" | "top";    // kept for compatibility; 9:16 now always fills the screen
-}> = ({ participants, layout = "grid", aspect = "16:9", activeSpeaker, title = "Weekly team sync", clock = "00:42:13", selfMuted = false, align = "center" }) => {
+  // opt-in screen share (SCREEN SHARE.): the shared content (drawn in a 1600x900 box) takes the main area and the
+  // participants move to a strip (9:16: 2-column grid under the share; 16:9: column on the right). Omit = old layouts.
+  // ratio: shared content width/height (content is drawn in a (900*ratio) x 900 box; default 16:9). 9:16 uses 3 columns.
+  share?: { by: string; content: React.ReactNode; ratio?: number };
+}> = ({ participants, layout = "grid", aspect = "16:9", activeSpeaker, title = "Weekly team sync", clock = "00:42:13", selfMuted = false, align = "center", share }) => {
   const [W, H] = aspect === "16:9" ? [1920, 1080] : [1080, 1920];
   const topH = aspect === "16:9" ? 64 : 110, barH = aspect === "16:9" ? 110 : 170;
   const gap = aspect === "16:9" ? 24 : 20;
   const areaY = topH + gap, areaH = H - topH - barH - gap * 2;
   const n = participants.length;
   const tiles: { x: number; y: number; w: number; i: number; h?: number }[] = [];
-  if (aspect === "9:16") {
+  let shareBox: { x: number; y: number; w: number; h: number } | undefined;
+  const bannerH = aspect === "16:9" ? 40 : 54;
+  if (share && aspect === "9:16") {
+    shareBox = { x: gap, y: areaY + bannerH + 8, w: W - 2 * gap, h: (W - 2 * gap) / (share.ratio ?? 16 / 9) };
+    const cols = n > 4 ? 3 : 2, top = shareBox.y + shareBox.h + gap, rows = Math.ceil(n / cols), tw = (W - gap * (cols + 1)) / cols;
+    const rh = (H - barH - gap - top - gap * (rows - 1)) / rows;
+    participants.forEach((_, i) => tiles.push({ x: gap + (i % cols) * (tw + gap), y: top + Math.floor(i / cols) * (rh + gap), w: tw, i, h: rh }));
+  } else if (share) {
+    // strip of tiles sized so all of them fit the height; share box keeps the content's exact aspect (no cropping)
+    const sgap = gap * 0.6, sh = Math.min(186, (areaH - sgap * (n - 1)) / Math.max(1, n)), sw = sh / 0.5625;
+    const r = share.ratio ?? 16 / 9;
+    let bh = areaH - bannerH - 8, bw = bh * r;
+    if (bw > W - 3 * gap - sw) { bw = W - 3 * gap - sw; bh = bw / r; }
+    const x0 = (W - (bw + gap + sw)) / 2;
+    shareBox = { x: x0, y: areaY + bannerH + 8, w: bw, h: bh };
+    participants.forEach((_, i) => tiles.push({ x: x0 + bw + gap, y: areaY + i * (sh + sgap), w: sw, i }));
+  } else if (aspect === "9:16") {
     // VERTICAL: tiles fill the whole screen. Rows of 1 or 2; a full-width row (speaker / odd first person) is taller.
     const order = layout === "speaker" ? [activeSpeaker ?? 0, ...participants.map((_, i) => i).filter((i) => i !== (activeSpeaker ?? 0))] : participants.map((_, i) => i);
     const rows: number[][] = [];
@@ -306,6 +326,15 @@ export const VideoCallScreen: React.FC<{
       <circle cx={aspect === "16:9" ? 34 : 50} cy={topH / 2} r={aspect === "16:9" ? 9 : 13} fill="#3DBE62" />
       <text x={aspect === "16:9" ? 56 : 80} y={topH / 2 + (aspect === "16:9" ? 8 : 12)} fontFamily={FONT} fontSize={aspect === "16:9" ? 24 : 34} fontWeight={600} fill="#E8EAF0">{title}</text>
       <text x={W - (aspect === "16:9" ? 40 : 50)} y={topH / 2 + (aspect === "16:9" ? 8 : 12)} textAnchor="end" fontFamily={FONT} fontSize={aspect === "16:9" ? 24 : 34} fill="#9AA0AC">{clock}</text>
+      {share && shareBox && (
+        <g>
+          <rect x={shareBox.x} y={shareBox.y - bannerH - 8} width={shareBox.w} height={bannerH} rx={bannerH / 2} fill="#1E3A2A" />
+          <circle cx={shareBox.x + bannerH * 0.6} cy={shareBox.y - 8 - bannerH / 2} r={bannerH * 0.18} fill="#3DBE62" />
+          <text x={shareBox.x + bannerH} y={shareBox.y - 8 - bannerH / 2 + bannerH * 0.18} fontFamily={FONT} fontSize={bannerH * 0.5} fontWeight={600} fill="#BFF0CF">{`You are viewing ${share.by}'s screen`}</text>
+          <svg x={shareBox.x} y={shareBox.y} width={shareBox.w} height={shareBox.h} viewBox={`0 0 ${900 * (share.ratio ?? 16 / 9)} 900`} preserveAspectRatio="xMidYMid slice">{share.content}</svg>
+          <rect x={shareBox.x} y={shareBox.y} width={shareBox.w} height={shareBox.h} fill="none" stroke="#3DBE62" strokeWidth={6} />
+        </g>
+      )}
       {tiles.map((t) => participants[t.i] && <CallTile key={t.i} p={participants[t.i]} x={t.x} y={t.y} w={t.w} i={t.i} hPx={t.h} active={t.i === activeSpeaker} />)}
       {/* toolbar */}
       <rect y={H - barH} width={W} height={barH} fill="#1C1F26" />

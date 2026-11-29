@@ -1,0 +1,91 @@
+{
+ "duration_s": 17.69,
+ "tempo": 1.0,
+ "beats": {
+  "joins": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "share_on": 2.46,
+  "clicks": 9.08,
+  "freeze": 12.52
+ },
+ "vo": [
+  {
+   "id": "A1",
+   "at": 0.3
+  },
+  {
+   "id": "P3a",
+   "at": 4.06
+  },
+  {
+   "id": "P3b",
+   "at": 5.0
+  },
+  {
+   "id": "A2",
+   "at": 7.13
+  },
+  {
+   "id": "A3a",
+   "at": 9.88
+  },
+  {
+   "id": "A3b",
+   "at": 10.74
+  },
+  {
+   "id": "A4",
+   "at": 13.92
+  }
+ ],
+ "sfx": [
+  {
+   "name": "share_start",
+   "at": 2.46,
+   "gain": 0.5
+  },
+  {
+   "name": "mouse_clicks",
+   "at": 9.08,
+   "gain": 0.7,
+   "dur": 2.4,
+   "fade": 0.2
+  },
+  {
+   "name": "mouse_clicks",
+   "at": 9.21,
+   "gain": 0.5,
+   "dur": 2.2,
+   "fade": 0.2
+  },
+  {
+   "name": "game_loop",
+   "at": 2.51,
+   "gain": 0.4,
+   "dur": 10.009999999999998,
+   "fade": 0.01
+  },
+  {
+   "name": "tire_screech",
+   "at": 3.36,
+   "gain": 0.3
+  },
+  {
+   "name": "freeze_stutter",
+   "at": 12.52,
+   "gain": 0.38,
+   "dur": 1.0,
+   "fade": 0.05
+  },
+  {
+   "name": "error_chime",
+   "at": 13.57,
+   "gain": 0.4
+  }
+ ]
+}
