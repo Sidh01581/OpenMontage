@@ -1,0 +1,103 @@
+{
+ "voice": "am_adam",
+ "speed": 0.88,
+ "duration": 48.9,
+ "lines": [
+  {
+   "id": "t01",
+   "text": "Tomorrow.",
+   "start": 0.0,
+   "end": 0.785
+  },
+  {
+   "id": "t02",
+   "text": "It's probably one of the most dangerous words in our lives.",
+   "start": 2.985,
+   "end": 6.14
+  },
+  {
+   "id": "t03",
+   "text": "Tomorrow, I'll wake up early.",
+   "start": 7.54,
+   "end": 9.206
+  },
+  {
+   "id": "t04",
+   "text": "Tomorrow, I'll start working out.",
+   "start": 10.006,
+   "end": 11.857
+  },
+  {
+   "id": "t05",
+   "text": "Tomorrow, I'll learn that new skill.",
+   "start": 12.657,
+   "end": 14.473
+  },
+  {
+   "id": "t06",
+   "text": "Tomorrow, I'll finally work on the dream I've been putting off for years.",
+   "start": 15.273,
+   "end": 19.158
+  },
+  {
+   "id": "t07",
+   "text": "And somehow... tomorrow becomes next Monday.",
+   "start": 20.758,
+   "end": 23.426
+  },
+  {
+   "id": "t08",
+   "text": "Next Monday becomes next month.",
+   "start": 24.326,
+   "end": 26.286
+  },
+  {
+   "id": "t09",
+   "text": "And before we realize it, another year has passed.",
+   "start": 27.186,
+   "end": 29.873
+  },
+  {
+   "id": "t10",
+   "text": "We all have goals.",
+   "start": 31.673,
+   "end": 32.904
+  },
+  {
+   "id": "t11",
+   "text": "We all have dreams.",
+   "start": 33.504,
+   "end": 34.841
+  },
+  {
+   "id": "t12",
+   "text": "We all know what we should be doing.",
+   "start": 35.441,
+   "end": 37.211
+  },
+  {
+   "id": "t13",
+   "text": "But knowing what to do... and actually doing it...",
+   "start": 38.611,
+   "end": 41.248
+  },
+  {
+   "id": "t14",
+   "text": "Are two very different things.",
+   "start": 41.948,
+   "end": 43.58
+  },
+  {
+   "id": "t15",
+   "text": "And the difference between them is",
+   "start": 44.98,
+   "end": 46.661
+  },
+  {
+   "id": "t16",
+   "text": "discipline.",
+   "start": 48.061,
+   "end": 48.903
+  }
+ ]
+}
