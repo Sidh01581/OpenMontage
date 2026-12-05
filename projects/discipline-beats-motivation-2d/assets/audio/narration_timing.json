@@ -1,0 +1,399 @@
+{
+ "voice": "am_adam",
+ "speed": 0.88,
+ "duration": 243.59,
+ "lines": [
+  {
+   "id": "s1_01",
+   "section": "s1",
+   "text": "Here's the problem with waiting to feel ready.",
+   "start": 0.0,
+   "end": 2.384
+  },
+  {
+   "id": "s1_02",
+   "section": "s1",
+   "text": "Motivation is a feeling.",
+   "start": 3.584,
+   "end": 5.339
+  },
+  {
+   "id": "s1_03",
+   "section": "s1",
+   "text": "And like every feeling... it comes, and it goes.",
+   "start": 6.089,
+   "end": 8.887
+  },
+  {
+   "id": "s1_04",
+   "section": "s1",
+   "text": "It shows up after a great video. On the first day of a new year. On a fresh Monday morning.",
+   "start": 10.087,
+   "end": 15.581
+  },
+  {
+   "id": "s1_05",
+   "section": "s1",
+   "text": "For a few days, everything feels possible.",
+   "start": 16.331,
+   "end": 18.812
+  },
+  {
+   "id": "s1_06",
+   "section": "s1",
+   "text": "Then life gets busy. You're tired. It's cold outside.",
+   "start": 20.012,
+   "end": 23.47
+  },
+  {
+   "id": "s1_07",
+   "section": "s1",
+   "text": "And the feeling that got you started quietly fades away.",
+   "start": 24.22,
+   "end": 27.246
+  },
+  {
+   "id": "s1_08",
+   "section": "s1",
+   "text": "That's not a flaw in you. That's simply how feelings work.",
+   "start": 28.446,
+   "end": 31.744
+  },
+  {
+   "id": "s1_09",
+   "section": "s1",
+   "text": "They rise... and they fall.",
+   "start": 32.494,
+   "end": 34.025
+  },
+  {
+   "id": "s1_10",
+   "section": "s1",
+   "text": "Waiting for motivation is like waiting for perfect weather before you start a long walk.",
+   "start": 35.225,
+   "end": 40.48
+  },
+  {
+   "id": "s1_11",
+   "section": "s1",
+   "text": "So if your plan depends on feeling motivated... your plan depends on luck.",
+   "start": 41.23,
+   "end": 45.742
+  },
+  {
+   "id": "s2_01",
+   "section": "s2",
+   "text": "Discipline is different.",
+   "start": 47.642,
+   "end": 49.1
+  },
+  {
+   "id": "s2_02",
+   "section": "s2",
+   "text": "Discipline isn't a mood. It's a system.",
+   "start": 49.85,
+   "end": 52.344
+  },
+  {
+   "id": "s2_03",
+   "section": "s2",
+   "text": "A mood asks: how do I feel today? A system only asks: what time is it?",
+   "start": 53.094,
+   "end": 57.501
+  },
+  {
+   "id": "s2_04",
+   "section": "s2",
+   "text": "It's a decision you make once... so you don't have to make it again every morning.",
+   "start": 58.701,
+   "end": 63.026
+  },
+  {
+   "id": "s2_05",
+   "section": "s2",
+   "text": "The time is already set. The shoes are already by the door. The plan is already written down.",
+   "start": 63.776,
+   "end": 69.324
+  },
+  {
+   "id": "s2_06",
+   "section": "s2",
+   "text": "You don't wait to feel like it. You simply follow what you already decided.",
+   "start": 70.074,
+   "end": 74.143
+  },
+  {
+   "id": "s2_07",
+   "section": "s2",
+   "text": "Research on self-control points the same way.",
+   "start": 75.343,
+   "end": 78.008
+  },
+  {
+   "id": "s2_08",
+   "section": "s2",
+   "text": "People who seem to have great willpower often aren't fighting temptation all day.",
+   "start": 78.758,
+   "end": 83.137
+  },
+  {
+   "id": "s2_09",
+   "section": "s2",
+   "text": "They've built habits that make the right choice the easy one.",
+   "start": 83.887,
+   "end": 86.911
+  },
+  {
+   "id": "s2_10",
+   "section": "s2",
+   "text": "Motivation gets you started. A system keeps you going.",
+   "start": 88.111,
+   "end": 91.675
+  },
+  {
+   "id": "s3_01",
+   "section": "s3",
+   "text": "Picture two calendars. Same goal. Same month.",
+   "start": 93.575,
+   "end": 96.475
+  },
+  {
+   "id": "s3_02",
+   "section": "s3",
+   "text": "One is full of small ticks. Not perfect. There's a gap here and there.",
+   "start": 97.225,
+   "end": 101.079
+  },
+  {
+   "id": "s3_03",
+   "section": "s3",
+   "text": "The other is empty.",
+   "start": 101.829,
+   "end": 103.109
+  },
+  {
+   "id": "s3_04",
+   "section": "s3",
+   "text": "Both people wanted the same thing. The difference isn't talent.",
+   "start": 104.309,
+   "end": 107.961
+  },
+  {
+   "id": "s3_05",
+   "section": "s3",
+   "text": "It's showing up, again and again, until it becomes automatic.",
+   "start": 108.711,
+   "end": 112.374
+  },
+  {
+   "id": "s3_06",
+   "section": "s3",
+   "text": "And that takes longer than most people think.",
+   "start": 113.124,
+   "end": 115.395
+  },
+  {
+   "id": "s3_07",
+   "section": "s3",
+   "text": "In one small study from University College London, a new daily habit took sixty-six days, on average, to feel automatic.",
+   "start": 116.145,
+   "end": 124.088
+  },
+  {
+   "id": "s3_08",
+   "section": "s3",
+   "text": "For some people it was eighteen days. For others, far longer.",
+   "start": 124.838,
+   "end": 128.401
+  },
+  {
+   "id": "s3_09",
+   "section": "s3",
+   "text": "And missing a single day didn't undo the progress.",
+   "start": 129.151,
+   "end": 132.145
+  },
+  {
+   "id": "s3_10",
+   "section": "s3",
+   "text": "So don't aim for perfect. Aim for consistent.",
+   "start": 132.895,
+   "end": 135.794
+  },
+  {
+   "id": "s4_01",
+   "section": "s4",
+   "text": "So how do you build it? Make it easy. Four steps.",
+   "start": 137.694,
+   "end": 140.568
+  },
+  {
+   "id": "s4_02",
+   "section": "s4",
+   "text": "One. Start tiny.",
+   "start": 141.768,
+   "end": 142.967
+  },
+  {
+   "id": "s4_03",
+   "section": "s4",
+   "text": "Not an hour at the gym. One push-up. Two pages. Five minutes.",
+   "start": 143.717,
+   "end": 147.771
+  },
+  {
+   "id": "s4_04",
+   "section": "s4",
+   "text": "A start so small it feels almost silly to skip.",
+   "start": 148.521,
+   "end": 151.241
+  },
+  {
+   "id": "s4_05",
+   "section": "s4",
+   "text": "You're not training your body yet. You're training yourself to show up.",
+   "start": 151.991,
+   "end": 155.691
+  },
+  {
+   "id": "s4_06",
+   "section": "s4",
+   "text": "On low days, tiny still counts. On good days, you can always do more.",
+   "start": 156.441,
+   "end": 160.667
+  },
+  {
+   "id": "s4_07",
+   "section": "s4",
+   "text": "Two. Same time, every day.",
+   "start": 161.867,
+   "end": 163.616
+  },
+  {
+   "id": "s4_08",
+   "section": "s4",
+   "text": "Decide exactly when and where. At five-thirty, before coffee, I walk.",
+   "start": 164.366,
+   "end": 168.747
+  },
+  {
+   "id": "s4_09",
+   "section": "s4",
+   "text": "When the time is decided in advance, you don't have to argue with yourself.",
+   "start": 169.497,
+   "end": 173.813
+  },
+  {
+   "id": "s4_10",
+   "section": "s4",
+   "text": "The same cue, at the same moment, slowly turns effort into routine.",
+   "start": 174.563,
+   "end": 178.77
+  },
+  {
+   "id": "s4_11",
+   "section": "s4",
+   "text": "Three. Remove friction.",
+   "start": 179.97,
+   "end": 181.372
+  },
+  {
+   "id": "s4_12",
+   "section": "s4",
+   "text": "Put the shoes by the door. Lay out your clothes the night before. Leave the book on your pillow. Charge the phone in another room.",
+   "start": 182.122,
+   "end": 189.496
+  },
+  {
+   "id": "s4_13",
+   "section": "s4",
+   "text": "Every bit of friction is a reason to quit. So remove the reasons.",
+   "start": 190.246,
+   "end": 194.308
+  },
+  {
+   "id": "s4_14",
+   "section": "s4",
+   "text": "Make the good choice the easiest one... and the easy distraction a little harder.",
+   "start": 195.058,
+   "end": 199.455
+  },
+  {
+   "id": "s4_15",
+   "section": "s4",
+   "text": "Four. Track it.",
+   "start": 200.655,
+   "end": 201.714
+  },
+  {
+   "id": "s4_16",
+   "section": "s4",
+   "text": "One tick on a calendar, every day you show up.",
+   "start": 202.464,
+   "end": 205.146
+  },
+  {
+   "id": "s4_17",
+   "section": "s4",
+   "text": "Writing your progress down really does help.",
+   "start": 205.896,
+   "end": 208.306
+  },
+  {
+   "id": "s4_18",
+   "section": "s4",
+   "text": "A blank square is a quiet reminder. A row of ticks is proof that you can do this.",
+   "start": 209.056,
+   "end": 213.779
+  },
+  {
+   "id": "s4_19",
+   "section": "s4",
+   "text": "And after a few weeks, you won't want to break the chain you can see.",
+   "start": 214.529,
+   "end": 218.069
+  },
+  {
+   "id": "s4_20",
+   "section": "s4",
+   "text": "Start tiny. Same time. Remove friction. Track it.",
+   "start": 219.269,
+   "end": 222.303
+  },
+  {
+   "id": "s5_01",
+   "section": "s5",
+   "text": "So tomorrow, when the alarm goes off at five-thirty... you won't need to feel motivated.",
+   "start": 224.203,
+   "end": 229.324
+  },
+  {
+   "id": "s5_02",
+   "section": "s5",
+   "text": "You'll already know what to do.",
+   "start": 230.074,
+   "end": 231.62
+  },
+  {
+   "id": "s5_03",
+   "section": "s5",
+   "text": "Motivation fades. Discipline stays.",
+   "start": 232.82,
+   "end": 235.33
+  },
+  {
+   "id": "s5_04",
+   "section": "s5",
+   "text": "Tomorrow isn't the enemy. A promise with no plan is.",
+   "start": 236.53,
+   "end": 240.004
+  },
+  {
+   "id": "s5_05",
+   "section": "s5",
+   "text": "Don't wait for tomorrow. Start today.",
+   "start": 241.204,
+   "end": 243.589
+  }
+ ]
+}

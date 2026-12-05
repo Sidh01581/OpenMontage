@@ -1,0 +1,57 @@
+{
+ "voice": "am_adam",
+ "speed": 0.88,
+ "lead_included": 1.6,
+ "duration": 32.75,
+ "lines": [
+  {
+   "id": "o1",
+   "text": "5:30 a.m. He promised himself he'd wake up early.",
+   "spoken": "Five thirty a.m. He promised himself he'd wake up early.",
+   "start": 1.6,
+   "end": 5.397
+  },
+  {
+   "id": "o2",
+   "text": "Tomorrow, I'll start working out.",
+   "spoken": "Tomorrow, I'll start working out.",
+   "start": 8.997,
+   "end": 10.848
+  },
+  {
+   "id": "o3",
+   "text": "Tomorrow, I'll learn that new skill.",
+   "spoken": "Tomorrow, I'll learn that new skill.",
+   "start": 12.748,
+   "end": 14.565
+  },
+  {
+   "id": "o4",
+   "text": "Tomorrow, I'll start eating healthy.",
+   "spoken": "Tomorrow, I'll start eating healthy.",
+   "start": 16.565,
+   "end": 18.617
+  },
+  {
+   "id": "o5",
+   "text": "And somehow, every one of them... gets pushed to tomorrow.",
+   "spoken": "And somehow, every one of them... gets pushed to tomorrow.",
+   "start": 20.617,
+   "end": 23.86
+  },
+  {
+   "id": "o6",
+   "text": "By the end of the day, nothing has changed. Except how he feels.",
+   "spoken": "By the end of the day, nothing has changed. Except how he feels.",
+   "start": 25.76,
+   "end": 29.416
+  },
+  {
+   "id": "o7",
+   "text": "Sound familiar?",
+   "spoken": "Sound familiar?",
+   "start": 31.716,
+   "end": 32.75
+  }
+ ]
+}

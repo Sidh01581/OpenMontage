@@ -22,10 +22,16 @@ export const CAPTION_STYLE = {
 
 export const KitCaptions: React.FC<{ cues: Cue[]; position?: "bottom" | "top" }> = ({ cues, position = "bottom" }) => {
   const f = useCurrentFrame(); const { fps, height } = useVideoConfig(); const t = f / fps;
-  const c = cues.find((x) => t >= x.start && t < x.end);
-  if (!c) return null;
-  const o = Math.min(interpolate(t, [c.start, c.start + 0.15], [0, 1], { extrapolateRight: "clamp" }),
-                     interpolate(t, [c.end - 0.15, c.end], [1, 0], { extrapolateLeft: "clamp" }));
+  // back-to-back cues (gap < 0.12 s) switch instantly: no fade-out/fade-in dip, so no faint half-visible captions between phrases
+  let i = cues.findIndex((x) => t >= x.start && t < x.end);
+  if (i < 0) {   // inside a tiny gap between two touching cues: keep showing the previous one
+    i = cues.findIndex((x, k) => k + 1 < cues.length && t >= x.end && t < cues[k + 1].start && cues[k + 1].start - x.end < 0.12);
+  }
+  if (i < 0) return null;
+  const c = cues[i];
+  const joinPrev = i > 0 && c.start - cues[i - 1].end < 0.12;
+  // full opacity within 2 frames; no fade-out at all (a faint half-visible box is never shown)
+  const o = joinPrev ? 1 : interpolate(t, [c.start, c.start + 0.08], [0.35, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const s = height / 720;
   return (
     <AbsoluteFill style={{ justifyContent: position === "bottom" ? "flex-end" : "flex-start", alignItems: "center",
