@@ -96,8 +96,9 @@ The component is `remotion-composer/src/kits/stylized3d/KitCaptions.tsx` (`<KitC
 - **Box:** `rgba(0,0,0,0.78)`, 1 px border `rgba(255,255,255,0.16)`, radius 12, padding 8/22/10, light text shadow and stroke.
 - Use **the same box on every line**, including one-word lines.
 - **Position:** lower third, 7% from the bottom, max width 80%.
-- **Cue length:** at most 7 words per cue. Longer lines split at the midpoint.
-- **Timing:** word-timed from Whisper. Each cue appears 0.05 s before its first word and holds 0.35 s after its last word, with 0.15 s fades.
+- **Cue length:** at most 7 words per cue. Use `compose.py --smart-split`, which breaks at sentence ends first, then at commas or ellipses, and only then at the midpoint.
+- **Timing:** word-timed from Whisper. Each cue appears 0.05 s before its first word and holds 0.35 s after its last word.
+- **Opacity:** a cue reaches full opacity within 2 frames and **never fades out**. Back-to-back cues switch instantly. A half-faded box at a cut reads as broken, so `KitCaptions` does this for you.
 - **Burn in with Remotion.** The local ffmpeg has no libass. Always ship an `.srt` with the same cues alongside the video.
 
 ## 7. Audio
@@ -105,7 +106,9 @@ The component is `remotion-composer/src/kits/stylized3d/KitCaptions.tsx` (`<KitC
 - **Voice:** Kokoro, local. `am_adam` at speed 0.88 for reflective narration. Text exact, verified by Whisper.
 - **Music:** soft solo piano (Pixabay, free). It enters about 0.3 s after the first line, sits at 0.5× and ducks a further 35% under speech, with a 5 s fade out.
 - **Sound effects:** sparse and literal (alarm beeps that stop on the press, a button click).
-- **Loudness target:** **−16 LUFS integrated, −1.5 dBTP true peak, LRA 11**, set with ffmpeg `loudnorm`. Accept anything within ±1 LU (TOMORROW measured −17).
+- **Loudness target:** **−16 LUFS integrated** by default, or **−14 LUFS** when the user asks (Discipline Beats Motivation). Peaks at or below **−1.5 dBTP**, LRA 11. Accept anything within ±1 LU (TOMORROW measured −17, DBM v2 −14.3).
+- **Normalize once, linearly, on the finished film.** Build the mix with `compose.py --no-loudnorm`, then run a two-pass `loudnorm … linear=true` followed by `alimiter=limit=0.79`. Single-pass (dynamic) loudnorm lifts quiet passages: in DBM v2 it pushed the cold-open alarm and whisper up to narration level.
+- **Effect levels under the voice:** effects at a gain of 0.06–0.10 (−20 to −24 dB), the alarm at 0.03, and a character whisper at about 0.22–0.26. Each should land 6–10 dB under the narration, measured on the final file with `volumedetect` over each window. Check that a whispered line is still intelligible with Whisper.
 - Mix at 48 kHz stereo. Mux the final file as AAC 192 kb/s.
 - Build it with `kits/stylized3d_room/audio/compose.py`.
 
@@ -125,3 +128,45 @@ The component is `remotion-composer/src/kits/stylized3d/KitCaptions.tsx` (`<KitC
 - Encode frames with `ffmpeg -framerate 24 -i f_%04d.png -c:v libx264 -crf 16 (draft) / 14 (final) -pix_fmt yuv420p`.
 - Then render in Remotion (`--crf 20` draft / `16` final) and remux the audio with `-c:v copy -c:a aac -b:a 192k -movflags +faststart`.
 - For split screens or a second variant of a shot, render it at an **offset time range** (for example t+100 s) in the same Blender file, then composite it in Remotion.
+
+---
+
+## 9. Lessons from Discipline Beats Motivation v2 (cartoon, Dec 2026)
+
+These came from seven rounds of user review on the LATER.-style cartoon (`remotion-composer/projects/discipline-cartoon/`, `projects/discipline-beats-motivation-cartoon/`). They apply to any character video, 2D or 3D.
+
+### Characters: always visible, always moving
+- **No hand-only shots.** A floating hand doing an action (pressing the alarm, grabbing a snack, ticking a box, holding a mug) was rejected every time. Show a **medium shot with the character's face, torso and arm** doing the action. A close-up of the hand of about 1 s is fine *after* the medium shot, never on its own.
+- **Use IK to make contact.** Place the hand on the target with a two-joint arm solver (`armIK` in `actions.tsx`), rather than guessing joint angles. If the body can't reach the target, move the body or the prop: for example, Theo sits on the bed edge next to the nightstand.
+- **Constant small movement in every shot:** breathing bob, blinks, slow head sway and slight arm drift, built into the rig so every shot gets it for free. Add **gestures on key words**: point at the clock on "what time is it?", raise a hand on "four steps", shrug, nod, count. A character standing still while the narrator talks reads as "just listening".
+- **Show real action, not symbols.** When the script says push-up, run or train, show a full-body side view of it. `actions.tsx` has reusable loops: `pushUp` (toes pinned, hands planted under the shoulders), `runPose` (cartoon run), and `boxPose` (jab and cross with the guard low). Render a 5 s test clip of a new loop before using it.
+- **Make effort legible.** A push-up on a "low day" looked like a collapse until it got a rep counter ("1 · tiny still counts").
+- **Fallback rule:** if a new full-body pose looks off in the draft, switch to a simple close-up (hands on the rug, shoes being lifted) and tell the user which shot and why. Don't keep reworking it.
+
+### Anatomy rules (in addition to `character-pose-feedback`)
+- **Hands never touch the face.** Check gestures, boxing guards (keep fists at chest height), raised arms and phone holds in a close-up crop. Draw the arm in front of the body, angled forward rather than straight up.
+- **Drinks stay below the chin.** A sip is shown as lifting the mug to just under the chin, and the user confirmed this. Phones are held out or off-frame, with only their glow on the face.
+- **Keep the approved character design** (Theo's reference-sheet hair, no top spike) in every shot, including copied older rigs. Swap the hair in the copy, never in the source project.
+
+### Sets and props
+- **Proportion the set to the big-headed character.** The original bed read as toy-sized. Make furniture about 1.5× and give the bed a headboard, mattress, pillow and blanket. Rest the head on the pillow using one shared lying placement (`LIE_AT`), so every bed shot matches.
+- **A change to a shared set element** (bed, room, nightstand) touches most shots. In Remotion, render the whole film again: about 4 min at 1080p for 4:42. It's cheaper and cleaner than stitching old and new renders, which also caused a timebase mismatch once.
+
+### The antagonist (Later the blob)
+- **Use the antagonist through the middle,** not only at the start and end. Small, funny reaction gags work: peeking from behind a poster, a sweat drop, a confused or worried face, shrinking a little with each step the hero completes. Keep it small and cute, not scary.
+
+### Openings and pacing
+- **A text-only hook was replaced** by a story cold open: alarm, snooze, a whispered "tomorrow…", a quick list of postponed goals, one emotional close-up, then the antagonist's grin. End the opening with a short silent beat before the main narration.
+- **Don't repeat a shot.** If a later line would reuse an opening shot, use a different angle or pose (the beanbag close-up became a wide shot).
+- **Keep a static info graphic short,** for example the 66-day grid. Cut to the character reacting to it: looking up and counting.
+- **Shot length:** no shot over 5 s. Montages of 0.8–1 s cuts (calendar day → action → calendar day → stronger action) carry "doing it again and again".
+
+### Text on screen
+- **Credits must be readable on a phone:** about 72 px at 1080p, white on a dark box. If a full credit wraps and covers the subject, shorten it on screen and keep the full form in `description.txt`, for example "Lally et al. (2010), UCL".
+- **Keep the subject clear of captions and credits.** Credits take the top ~130 px and captions the bottom ~20%. Reframe posters, boards and lists so nothing important sits under either. Every label must sit fully inside its card, without clipping.
+- **Animated reveals finish while the line is on screen.** For example, all four "tomorrow"s are written before the "gets pushed to tomorrow" caption ends.
+
+### Process that saved iterations
+- **Check frames yourself before showing the user.** After every draft, pull one still per shot (contact sheets of 30) and check them for hands on faces, captions covering subjects, clipped labels, dark or empty frames, and props in the wrong place.
+- **Type-checking isn't enough.** `tsc` didn't catch a missing import in a copied file, and the 1080p render failed on it. Render a still of every changed shot before the full render.
+- **Never edit the source project.** Copy the rig, sets and shots into the new project folder, and note in the description which original project they came from.
