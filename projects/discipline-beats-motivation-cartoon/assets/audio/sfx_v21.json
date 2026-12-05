@@ -1,0 +1,202 @@
+[
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/discipline-beats-motivation-cartoon/assets/audio/sfx/alarm_open.wav",
+  "at": 0.0,
+  "gain": 0.032
+ },
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/later/assets/audio/sfx/lamp_click.wav",
+  "at": 6.3,
+  "gain": 0.1
+ },
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/discipline-beats-motivation-cartoon/assets/audio/sfx/whisper.wav",
+  "at": 7.6,
+  "gain": 0.22
+ },
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/later/assets/audio/sfx/laptop_close.wav",
+  "at": 15.6,
+  "gain": 0.065
+ },
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/later/assets/audio/sfx/drawer_slide_thud.wav",
+  "at": 16.5,
+  "gain": 0.05
+ },
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/later/assets/audio/sfx/mug_scrape.wav",
+  "at": 18.9,
+  "gain": 0.065
+ },
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/later/assets/audio/sfx/marker_squeak.wav",
+  "at": 20.57,
+  "gain": 0.05
+ },
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/later/assets/audio/sfx/marker_squeak.wav",
+  "at": 21.02,
+  "gain": 0.05
+ },
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/later/assets/audio/sfx/marker_squeak.wav",
+  "at": 21.48,
+  "gain": 0.05
+ },
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/later/assets/audio/sfx/marker_squeak.wav",
+  "at": 21.94,
+  "gain": 0.05
+ },
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/later/assets/audio/sfx/exhale.wav",
+  "at": 24.95,
+  "gain": 0.09
+ },
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/later/assets/audio/sfx/low_swell.wav",
+  "at": 29.6,
+  "gain": 0.06
+ },
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/later/assets/audio/sfx/note_slap.wav",
+  "at": 47.521,
+  "gain": 0.065
+ },
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/later/assets/audio/sfx/timelapse_whoosh.wav",
+  "at": 57.645,
+  "gain": 0.065
+ },
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/later/assets/audio/sfx/lamp_click.wav",
+  "at": 81.292,
+  "gain": 0.1
+ },
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/later/assets/audio/sfx/marker_squeak.wav",
+  "at": 83.675,
+  "gain": 0.065
+ },
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/later/assets/audio/sfx/clock_tick_13s.wav",
+  "at": 89.01,
+  "gain": 0.08
+ },
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/later/assets/audio/sfx/later_whoosh.wav",
+  "at": 126.275,
+  "gain": 0.065
+ },
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/later/assets/audio/sfx/clock_spin.wav",
+  "at": 141.936,
+  "gain": 0.065
+ },
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/later/assets/audio/sfx/timer_crank.wav",
+  "at": 144.442,
+  "gain": 0.065
+ },
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/later/assets/audio/sfx/shimmer_grow.wav",
+  "at": 149.57,
+  "gain": 0.065
+ },
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/later/assets/audio/sfx/pencil_tick.wav",
+  "at": 163.376,
+  "gain": 0.1
+ },
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/later/assets/audio/sfx/later_whoosh.wav",
+  "at": 170.394,
+  "gain": 0.065
+ },
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/later/assets/audio/sfx/pen_slide_click.wav",
+  "at": 174.868,
+  "gain": 0.1
+ },
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/later/assets/audio/sfx/thump.wav",
+  "at": 178.542,
+  "gain": 0.065
+ },
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/later/assets/audio/sfx/pen_slide_click.wav",
+  "at": 194.967,
+  "gain": 0.1
+ },
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/discipline-beats-motivation-cartoon/assets/audio/sfx/alarm_short.wav",
+  "at": 197.691,
+  "gain": 0.025
+ },
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/later/assets/audio/sfx/notif_pop.wav",
+  "at": 203.122,
+  "gain": 0.065
+ },
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/later/assets/audio/sfx/pen_slide_click.wav",
+  "at": 213.07,
+  "gain": 0.1
+ },
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/later/assets/audio/sfx/drawer_slide_thud.wav",
+  "at": 222.04,
+  "gain": 0.1
+ },
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/later/assets/audio/sfx/pen_slide_click.wav",
+  "at": 233.755,
+  "gain": 0.1
+ },
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/later/assets/audio/sfx/marker_squeak.wav",
+  "at": 236.589,
+  "gain": 0.065
+ },
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/later/assets/audio/sfx/pencil_tick.wav",
+  "at": 240.121,
+  "gain": 0.1
+ },
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/later/assets/audio/sfx/pencil_tick.wav",
+  "at": 243.881,
+  "gain": 0.065
+ },
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/later/assets/audio/sfx/shimmer_shrink.wav",
+  "at": 248.054,
+  "gain": 0.065
+ },
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/discipline-beats-motivation-cartoon/assets/audio/sfx/alarm_short.wav",
+  "at": 256.853,
+  "gain": 0.025
+ },
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/later/assets/audio/sfx/lamp_click.wav",
+  "at": 259.835,
+  "gain": 0.1
+ },
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/later/assets/audio/sfx/shimmer_shrink.wav",
+  "at": 266.02,
+  "gain": 0.1
+ },
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/later/assets/audio/sfx/lamp_click.wav",
+  "at": 270.53,
+  "gain": 0.065
+ },
+ {
+  "file": "/Users/doncoronado/OpenMontage/projects/later/assets/audio/sfx/title_hit.wav",
+  "at": 277.9,
+  "gain": 0.07
+ }
+]
