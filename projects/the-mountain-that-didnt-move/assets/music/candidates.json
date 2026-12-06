@@ -1,0 +1,42 @@
+[
+ {
+  "file": "cand0.mp3",
+  "ok": true,
+  "title": null,
+  "artist": "AtlasAudio",
+  "duration": null,
+  "url": null,
+  "license": "Pixabay Content License (free, no attribution required)",
+  "err": null
+ },
+ {
+  "file": "cand1.mp3",
+  "ok": true,
+  "title": null,
+  "artist": "AtlasAudio",
+  "duration": null,
+  "url": null,
+  "license": "Pixabay Content License (free, no attribution required)",
+  "err": null
+ },
+ {
+  "file": "cand2.mp3",
+  "ok": true,
+  "title": null,
+  "artist": "AtlasAudio",
+  "duration": null,
+  "url": null,
+  "license": "Pixabay Content License (free, no attribution required)",
+  "err": null
+ },
+ {
+  "file": "cand3.mp3",
+  "ok": true,
+  "title": null,
+  "artist": "The_Mountain",
+  "duration": null,
+  "url": null,
+  "license": "Pixabay Content License (free, no attribution required)",
+  "err": null
+ }
+]
