@@ -1,0 +1,162 @@
+{
+ "voice": "am_onyx",
+ "speed": 0.86,
+ "pitch": 0.95,
+ "duration": 54.97,
+ "lines": [
+  {
+   "id": "l01",
+   "scene": 1,
+   "text": "Every morning, he tried climbing the same mountain.",
+   "start": 0.0,
+   "end": 2.877
+  },
+  {
+   "id": "l02",
+   "scene": 1,
+   "text": "And every evening... he came back defeated.",
+   "start": 3.227,
+   "end": 5.881
+  },
+  {
+   "id": "l03",
+   "scene": 2,
+   "text": "Some days, he climbed halfway.",
+   "start": 6.431,
+   "end": 8.596
+  },
+  {
+   "id": "l04",
+   "scene": 2,
+   "text": "Other days, he barely made it past the beginning.",
+   "start": 8.846,
+   "end": 11.672
+  },
+  {
+   "id": "l05",
+   "scene": 2,
+   "text": "He fell.",
+   "start": 11.972,
+   "end": 12.733
+  },
+  {
+   "id": "l06",
+   "scene": 2,
+   "text": "He failed.",
+   "start": 12.983,
+   "end": 14.0
+  },
+  {
+   "id": "l07",
+   "scene": 2,
+   "text": "And slowly, he started believing he wasn't strong enough.",
+   "start": 14.3,
+   "end": 17.435
+  },
+  {
+   "id": "l08",
+   "scene": 3,
+   "text": "One day, he looked at the mountain and said...",
+   "start": 17.985,
+   "end": 20.203
+  },
+  {
+   "id": "l09",
+   "scene": 3,
+   "text": "Why won't you get any easier?",
+   "start": 20.503,
+   "end": 22.246
+  },
+  {
+   "id": "l10",
+   "scene": 3,
+   "text": "But the mountain never answered.",
+   "start": 22.696,
+   "end": 24.69
+  },
+  {
+   "id": "l11",
+   "scene": 4,
+   "text": "An old traveler stopped beside him and said...",
+   "start": 25.24,
+   "end": 27.996
+  },
+  {
+   "id": "l12",
+   "scene": 4,
+   "text": "Look back.",
+   "start": 28.796,
+   "end": 29.609
+  },
+  {
+   "id": "l13",
+   "scene": 4,
+   "text": "He turned around.",
+   "start": 30.109,
+   "end": 31.373
+  },
+  {
+   "id": "l14",
+   "scene": 4,
+   "text": "And for the first time, he realized how far he had already climbed.",
+   "start": 31.623,
+   "end": 35.374
+  },
+  {
+   "id": "l15",
+   "scene": 4,
+   "text": "The mountain hadn't changed.",
+   "start": 35.674,
+   "end": 37.621
+  },
+  {
+   "id": "l16",
+   "scene": 4,
+   "text": "But he had.",
+   "start": 38.371,
+   "end": 39.209
+  },
+  {
+   "id": "l17",
+   "scene": 5,
+   "text": "Every fall had made him stronger.",
+   "start": 39.759,
+   "end": 42.006
+  },
+  {
+   "id": "l18",
+   "scene": 5,
+   "text": "Every failure had taught him something.",
+   "start": 42.256,
+   "end": 44.631
+  },
+  {
+   "id": "l19",
+   "scene": 5,
+   "text": "And every attempt had brought him closer.",
+   "start": 44.881,
+   "end": 47.263
+  },
+  {
+   "id": "l20",
+   "scene": 5,
+   "text": "Remember...",
+   "start": 47.663,
+   "end": 48.431
+  },
+  {
+   "id": "l21",
+   "scene": 5,
+   "text": "Sometimes life doesn't make the mountain easier to climb.",
+   "start": 48.781,
+   "end": 52.273
+  },
+  {
+   "id": "l22",
+   "scene": 5,
+   "text": "It makes you strong enough to reach the top.",
+   "start": 52.523,
+   "end": 54.975
+  }
+ ]
+}
